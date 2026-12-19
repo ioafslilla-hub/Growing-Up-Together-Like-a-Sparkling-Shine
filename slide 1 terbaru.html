@@ -1,0 +1,283 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Website</title>
+
+<style type="text/css">
+
+/* BODY */
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #E6FFFF;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+.header-atas {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 60px;
+    background-color: #F9D0DF;
+    border-bottom: 4px solid #FFFFFF;
+    box-shadow: 0px 3px 6px #B5D8D5;
+    z-index: 100;
+}
+
+.header-atas .logo {
+    float: left;
+    margin-left: 30px;
+    color: #FF6699;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    line-height: 60px;
+}
+
+.header-atas .menu {
+    float: right;
+    margin-right: 25px;
+    margin-top: 11px;
+}
+
+.header-atas .menu a {
+    display: inline-block;
+    color: #FF6699;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px 14px;
+    margin-left: 4px;
+    border-radius: 20px;
+}
+
+.header-atas .menu a:hover {
+    background-color: #FFFFFF;
+}
+
+.header-atas .menu a.aktif {
+    background-color: #FFFFFF;
+}
+
+/* JARAK HEADER */
+.jarak-header {
+    height: 64px;
+}
+
+/* GAMBAR UTAMA */
+.gambar-utama {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.gambar-utama table {
+    margin: 0 auto;
+    max-width: 100%;
+    background-color: #FADAE6;
+    padding: 10px;
+    border: 0;
+}
+
+.gambar-utama img {
+    display: block;
+    width: 100%;
+    max-width: 1169px;
+    height: auto;
+}
+
+/* TOMBOL */
+.style1 {
+    display: inline-block;
+    background-color: #F9D0DF;
+    color: #FF6699;
+    text-decoration: none;
+    padding: 16px 55px;
+    border-radius: 35px;
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    box-shadow: 0px 5px 10px #B5D8D5;
+}
+
+.style1:hover {
+    background-color: #FFFFFF;
+}
+
+/* FOOTER */
+.footer-bawah {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto 20px auto;
+    padding: 20px 25px;
+    background-color: #FFFBD6;
+    border: 3px solid #FBDDB7;
+    border-radius: 30px;
+    color: #7A4A5E;
+    text-align: left;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.footer-bawah .kiri {
+    float: left;
+    width: 60%;
+    margin-bottom: 15px;
+}
+
+.footer-bawah .kanan {
+    float: right;
+    width: 35%;
+    margin-bottom: 15px;
+}
+
+.footer-bawah h3 {
+    color: #FF6699;
+    font-size: 18px;
+    margin: 0px 0px 8px 0px;
+}
+
+.footer-bawah p {
+    font-size: 14px;
+    margin: 0px;
+    line-height: 22px;
+}
+
+.footer-bawah .copyright {
+    clear: both;
+    border-top: 2px dotted #FBDDB7;
+    padding-top: 10px;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 768px) {
+
+    .header-atas .logo {
+        display: none;
+    }
+
+    .header-atas .menu {
+        float: none;
+        margin: 0px;
+        padding: 11px 8px 0px 8px;
+        white-space: nowrap;
+        overflow-x: auto;
+    }
+
+    .header-atas .menu a {
+        font-size: 14px;
+        padding: 7px 10px;
+        margin: 0px 2px;
+    }
+
+    .gambar-utama {
+        padding: 15px 5px;
+    }
+
+    .gambar-utama table {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .style1 {
+        padding: 12px 20px;
+        font-size: 15px;
+        letter-spacing: 2px;
+        max-width: 90%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .footer-bawah .kiri,
+    .footer-bawah .kanan {
+        float: none;
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header-atas">
+
+    <a href="index.html" class="logo">My Website</a>
+
+    <div class="menu">
+        <a href="slide 1 terbaru.html" class="aktif">Home</a>
+        <a href="slide 2.html">Introduction</a>
+        <a href="slide 3.html">Character Profiles</a>
+        <a href="slide 20.html">Contact Us</a>
+    </div>
+
+</div>
+
+<!-- JARAK HEADER -->
+<div class="jarak-header"></div>
+
+<!-- GAMBAR UTAMA -->
+<div class="gambar-utama">
+
+    <table cellpadding="10">
+        <tr>
+            <td>
+                <img src="img/slid 1.png" alt="Welcome" />
+            </td>
+        </tr>
+    </table>
+
+    <br />
+    <br />
+
+    <!-- TOMBOL START -->
+    <a href="slide 2.html" class="style1">
+        Click Here for More Information!
+    </a>
+
+    <br />
+    <br />
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer-bawah">
+
+    <div class="kiri">
+        <h3>About Our Website</h3>
+        <p>
+            Welcome to our website! this website explores the topic of insecurities, helping people understand their feelings, recognize their strengths, and discover their potential for personal growth.
+        </p>
+    </div>
+
+    <div class="kanan">
+    <h3>Quick Links</h3>
+    <p>
+        <a href="slide 1 terbaru.html">Home</a> |
+        <a href="slide 2.html">Introduction</a> |
+        <a href="slide 3.html">Character Profiles</a> |
+        <a href="slide 20.html">Contact Us</a>
+    </p>
+</div>
+
+    <div class="copyright">
+        Copyright &copy; 2026 My Website. All Rights Reserved.
+    </div>
+
+</div>
+
+</body>
+</html>

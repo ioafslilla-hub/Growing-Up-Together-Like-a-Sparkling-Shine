@@ -1,0 +1,202 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://wwww.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+
+<style type="text/css">
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFE6F0;
+    margin: 0;
+    padding: 20px;
+}
+
+/* TOMBOL BACK BULAT */
+.back-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #F9D0DF;
+    color: #E88BAF;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.back-btn:hover {
+    background-color: #F8C5D9;
+    color: #FFFFFF;
+    transform: scale(1.1);
+}
+
+/* TOMBOL PROFCard */
+.contact-button {
+    display: inline-block;
+    padding: 13px 30px;
+    background-color: #F9BBD0;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: #E88BAF;
+    transform: scale(1.05);
+}
+
+/* TOMBOL NEXT */
+.next-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 20px;
+    background-color: #F9D0DF;
+    color: #FF6699;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+}
+
+.next-btn:hover {
+    background-color: #E88BAF;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+/* POSISI TOMBOL NAVIGASI */
+.navigation {
+    text-align: center;
+    max-width: 1280px;
+    margin: 25px auto 0;
+}
+
+/* TABEL RESPONSIVE */
+table {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border: 4px solid #FFFFFF;
+}
+
+td {
+    padding: 0;
+    text-align: center;
+}
+
+/* GAMBAR */
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ANIMASI SLIDE KE ATAS */
+.slide-up {
+    animation: slideUp 1s ease-out both;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .back-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .contact-button {
+        padding: 11px 24px;
+        font-size: 14px;
+    }
+
+    .next-btn {
+        padding: 11px 25px;
+        font-size: 14px;
+    }
+}
+
+.style1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #F9D0DF;
+    color: #FF6699;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+    margin-bottom: 20px;
+}
+.style5 {display: inline-block; padding: 12px 30px; border-radius: 20px; background-color: #F9D0DF; color: #FF6699; text-decoration: none; font-family: Arial, Helvetica, sans-serif; font-size: 20px; font-weight: bold; box-shadow: 0 3px 8px rgba(0,0,0,0.12); transition: 0.3s ease; }
+</style>
+</head>
+
+<body>
+
+<!-- TOMBOL BACK -->
+<a href="slide 14.html" class="style1">&#8592;</a>
+
+<!-- GAMBAR -->
+<table border="0" bordercolor="#FFFFFF">
+  <tr>
+    <td>
+      <img src="img/last slide.jpg"
+           alt="Last Slide"
+           class="slide-up" />
+    </td>
+  </tr>
+</table>
+
+<!-- TOMBOL NEXT -->
+<div class="navigation">
+    <a href="slide 20.html" class="style5">
+        Next    </a></div>
+
+<p>&nbsp;</p>
+
+</body>
+</html>

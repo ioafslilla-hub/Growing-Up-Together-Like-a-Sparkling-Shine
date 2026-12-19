@@ -1,0 +1,219 @@
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+<style type="text/css">
+
+body {
+    background-color: #FFFFE6;
+    margin: 0;
+    padding: 20px;
+}
+
+/* POSISI GAMBAR */
+.gambar {
+    margin: 0 auto;
+    text-align: center;
+    max-width: 100%;
+}
+
+.gambar table {
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+/* EFEK POP-UP GAMBAR */
+.zoom-link {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.zoom-link.pop {
+    animation: popEffect 0.45s ease forwards;
+    pointer-events: none;
+}
+
+@keyframes popEffect {
+    0% {
+        transform: scale(1);
+    }
+    45% {
+        transform: scale(0.94);
+    }
+    75% {
+        transform: scale(1.03);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* TOMBOL BACK DAN NEXT */
+.navigasi {
+    width: 80%;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.style3, .style4 {
+    display: inline-block;
+    background-color: #F9D0DF;
+    color: #F9D0DF;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0px 4px 8px #B5D8D5;
+    margin: 0 10px;
+}
+
+.style3:hover, .style4:hover {
+    background-color: #F9D0DF;
+    color: white;
+}
+
+.style5 {
+    color: #FF6699;
+}
+
+/* RESPONSIVE UNTUK HP */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .gambar {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .gambar table {
+        width: 100%;
+        height: auto;
+        table-layout: fixed;
+    }
+
+    .gambar td {
+        padding: 3px;
+    }
+
+    .gambar img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .zoom-link {
+        max-width: 100%;
+    }
+
+    .navigasi {
+        width: 100%;
+        margin: 20px auto;
+    }
+
+    .style3, .style4 {
+        padding: 10px 18px;
+        font-size: 15px;
+        margin: 5px;
+    }
+}
+
+</style>
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+
+</head>
+
+<body>
+
+<!-- GAMBAR -->
+
+<div class="gambar">
+
+<table border="1" align="center" cellpadding="5" cellspacing="5" bordercolor="#FFFFFF" bgcolor="#FFE6E6">
+  <tr>
+
+    <!-- MASKOT AKITO -->
+    <td rowspan="2">
+      <img src="img/maskot akito.jpg" width="378" height="706" />
+    </td>
+
+    <!-- GAMBAR TOYA -->
+    <td height="184">
+      <a href="slide 10.html" class="zoom-link">
+        <img src="img/toya satu.png" width="644" height="345" border="0" />
+      </a>
+    </td>
+
+    <!-- MASKOT TOYA -->
+    <td rowspan="2">
+      <img src="img/maskot toya.jpg" width="378" height="706" />
+    </td>
+
+  </tr>
+
+  <tr>
+
+    <!-- GAMBAR AKITO -->
+    <td>
+      <a href="slide 12.html" class="zoom-link">
+        <img src="img/akito satu.png" width="644" height="345" border="0" />
+      </a>
+    </td>
+
+  </tr>
+</table>
+
+</div>
+
+<!-- TOMBOL BACK DAN NEXT -->
+
+<div class="navigasi">
+
+  <a href="slide 4.html" class="style3">
+    <span class="style5">Back</span>
+  </a>
+
+  <a href="slide 14.html" class="style4">
+    <span class="style5">See Your Reflection</span>
+  </a>
+
+</div>
+
+<!-- JAVASCRIPT EFEK POP-UP -->
+
+<script type="text/javascript">
+
+var links = document.querySelectorAll(".zoom-link");
+
+for (var i = 0; i < links.length; i++) {
+
+    links[i].addEventListener("click", function(e) {
+
+        e.preventDefault();
+
+        var tujuan = this.href;
+
+        this.classList.add("pop");
+
+        setTimeout(function() {
+            window.location.href = tujuan;
+        }, 450);
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
+

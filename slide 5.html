@@ -1,0 +1,166 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<style type="text/css">
+body {
+    background-color: #FFEAF4;
+}
+
+/* POSISI GAMBAR DAN TOMBOL */
+.slide-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* TOMBOL BULAT */
+.nav-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    font-family: Arial;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #559D98;
+}
+
+.nav-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #F9D0DF;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    box-shadow: 0 4px 8px #B5D8D5;
+    transition: 0.2s;
+    margin-bottom: 7px;
+}
+
+.nav-button:hover .nav-circle {
+    background-color: #F9D0DF;
+    transform: scale(1.1);
+}
+
+.style1 {
+    font-size: 20px;
+    color: #FF6699;
+}
+
+.style2 {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #F9D0DF;
+    color: #FF6699;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    box-shadow: 0 4px 8px #B5D8D5;
+    transition: 0.2s;
+    margin-bottom: 7px;
+}
+
+.style3 {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #F9D0DF;
+    color: #FF6699;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    box-shadow: 0 4px 8px #B5D8D5;
+    transition: 0.2s;
+    margin-bottom: 7px;
+}
+
+.slide-container1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 10px;
+    }
+
+    .slide-container {
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .slide-container1 {
+        order: 1;
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .slide-container1 img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .slide-container > .nav-button:first-child {
+        order: 2;
+    }
+
+    .slide-container > .nav-button:last-child {
+        order: 3;
+    }
+
+    .style1 {
+        font-size: 16px;
+    }
+
+}
+
+</style>
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+</head>
+
+<body>
+
+<div class="slide-container">
+
+    <!-- TOMBOL BACK -->
+    <a href="slide 4.html" class="nav-button">
+        <div class="style3">&#8592;</div>
+        <span class="style1">Back</span>
+    </a>
+
+    <!-- GAMBAR DESAIN -->
+    <span class="slide-container1">
+        <img src="img/kohane info.png" width="1280" height="720" />
+    </span>
+
+    <!-- TOMBOL NEXT -->
+    <a href="slide 6.html" class="nav-button">
+        <div class="style2">&#8594;</div>
+        <span class="style1">Next</span>
+    </a>
+
+</div>
+
+</body>
+</html>

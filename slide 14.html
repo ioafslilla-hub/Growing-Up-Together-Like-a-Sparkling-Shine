@@ -1,0 +1,455 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Untitled Document</title>
+
+<style type="text/css">
+
+body {
+    background-color: #FFEAF4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* TABEL UTAMA */
+table {
+    margin: 0 auto;
+    max-width: 100%;
+    border-collapse: separate;
+}
+
+/* GAMBAR YANG BISA DIKLIK */
+.click-image {
+    cursor: pointer;
+    transition: transform 0.25s ease;
+    max-width: 100%;
+    height: auto;
+}
+
+.click-image:hover {
+    transform: scale(1.03);
+}
+
+/* BACKGROUND POP-UP */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* ISI POP-UP */
+.popup-content {
+    position: relative;
+    z-index: 2;
+    background: #FFFFFF;
+    padding: 12px;
+    border-radius: 12px;
+    width: 70%;
+    height: 70%;
+    max-width: 900px;
+    max-height: 700px;
+    box-sizing: border-box;
+    animation: popSmooth 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.popup-content iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 8px;
+    background: white;
+}
+
+/* ANIMASI POP */
+@keyframes popSmooth {
+    0% {
+        transform: scale(0.75);
+        opacity: 0;
+    }
+    65% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* LAPISAN SPARKLE */
+.sparkle-layer {
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* BINTANG SPARKLE */
+.sparkle {
+    position: absolute;
+    color: #FFFFFF;
+    font-size: 30px;
+    text-shadow:
+        0 0 5px #FFFFFF,
+        0 0 12px #FF9FCB,
+        0 0 22px #FF69B4;
+    opacity: 0;
+    animation: sparkleBurst 0.85s ease-out forwards;
+}
+
+.sparkle.pink {
+    color: #FFB6D5;
+    text-shadow:
+        0 0 5px #FFFFFF,
+        0 0 12px #FF69B4,
+        0 0 22px #FF69B4;
+}
+
+.sparkle.white {
+    color: #FFFFFF;
+}
+
+/* EFEK BERKILAU DAN MEMBESAR */
+@keyframes sparkleBurst {
+    0% {
+        opacity: 0;
+        transform: scale(0.1) rotate(0deg);
+    }
+
+    35% {
+        opacity: 1;
+        transform: scale(1.3) rotate(45deg);
+    }
+
+    70% {
+        opacity: 1;
+        transform: scale(0.9) rotate(90deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(0.1) rotate(135deg);
+    }
+}
+
+/* TOMBOL CLOSE */
+.close-popup {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: #F4A6C1;
+    color: white;
+    font-size: 21px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+/* TOMBOL BACK DAN NEXT */
+.navigation {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.navigation a {
+    display: inline-block;
+    background: #F4A6C1;
+    color: white;
+    text-decoration: none;
+    padding: 11px 28px;
+    margin: 5px;
+    border-radius: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    transition: 0.25s ease;
+}
+
+.navigation a:hover {
+    background: #E987AA;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE TABLET */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    table {
+        width: 100% !important;
+        height: auto !important;
+        table-layout: fixed;
+    }
+
+    td {
+        width: 50% !important;
+        padding: 3px;
+        box-sizing: border-box;
+    }
+
+    td[colspan="3"] {
+        width: 100% !important;
+    }
+
+    table img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .popup-overlay {
+        padding: 20px;
+    }
+
+    .popup-content {
+        width: 85%;
+        height: 65%;
+        max-height: 600px;
+    }
+
+    .navigation a {
+        padding: 10px 22px;
+        font-size: 14px;
+    }
+
+    .sparkle {
+        font-size: 25px;
+    }
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 8px;
+    }
+
+    table {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    td {
+        padding: 2px;
+    }
+
+    table img {
+        width: 100%;
+        height: auto;
+    }
+
+    .popup-overlay {
+        padding: 12px;
+    }
+
+    .popup-content {
+        width: 92%;
+        height: 55%;
+        padding: 8px;
+        border-radius: 10px;
+    }
+
+    .close-popup {
+        width: 30px;
+        height: 30px;
+        top: -12px;
+        right: -12px;
+        font-size: 19px;
+    }
+
+    .navigation {
+        margin-top: 18px;
+    }
+
+    .navigation a {
+        padding: 9px 20px;
+        font-size: 13px;
+        margin: 4px;
+    }
+
+    .sparkle {
+        font-size: 21px;
+    }
+}
+.style3 {font-size: 20px; font-weight: bold; color: #FF6699; }
+</style>
+</head>
+
+<body>
+
+<table width="838" height="317" border="4" align="center" bordercolor="#FFFFFF" bgcolor="#FFFFFF">
+
+  <tr>
+    <td colspan="3">
+      <div align="center">
+        <img src="img/Folder Baru/1.jpg" width="815" height="171" />
+      </div>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="415">
+      <div align="center">
+        <img class="click-image"
+             src="img/Folder Baru/2.jpg"
+             width="397" height="233"
+             onclick="openPopup('slide 15.html')" />
+      </div>
+    </td>
+
+    <td width="413">
+      <div align="center">
+        <img class="click-image"
+             src="img/Folder Baru/4.jpg"
+             width="397" height="233"
+             onclick="openPopup('slide 16.html')" />
+      </div>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      <div align="center">
+        <img class="click-image"
+             src="img/Folder Baru/6.jpg"
+             width="397" height="233"
+             onclick="openPopup('slide 17.html')" />
+      </div>
+    </td>
+
+    <td>
+      <div align="center">
+        <img class="click-image"
+             src="img/Folder Baru/8.jpg"
+             width="397" height="233"
+             onclick="openPopup('slide 18.html')" />
+      </div>
+    </td>
+  </tr>
+
+</table>
+
+<!-- POP-UP MELAYANG -->
+<div id="popupOverlay" class="popup-overlay" onclick="closeOutside(event)">
+
+    <!-- LAPISAN SPARKLE -->
+    <div id="sparkleLayer" class="sparkle-layer"></div>
+
+    <div class="popup-content">
+
+        <button class="close-popup" onclick="closePopup()">×</button>
+
+        <iframe id="popupFrame" src=""></iframe>
+
+    </div>
+
+</div>
+
+<!-- BACK DAN NEXT -->
+<div class="navigation">
+
+    <a href="slide 9.html" class="style3">Back</a>
+
+    <a href="slide 19.html" class="style3">Next</a></div>
+
+<script type="text/javascript">
+
+/* MEMBUKA POP-UP */
+function openPopup(page) {
+
+    document.getElementById("popupFrame").src = page;
+    document.getElementById("popupOverlay").style.display = "flex";
+
+    createSparkles();
+}
+
+/* MEMBUAT EFEK SPARKLE */
+function createSparkles() {
+
+    var layer = document.getElementById("sparkleLayer");
+
+    layer.innerHTML = "";
+
+    var positions = [
+        { side: "left", top: "15%" },
+        { side: "right", top: "20%" },
+        { side: "left", top: "30%" },
+        { side: "right", top: "38%" },
+        { side: "left", top: "48%" },
+        { side: "right", top: "55%" },
+        { side: "left", top: "67%" },
+        { side: "right", top: "73%" },
+        { side: "left", top: "83%" },
+        { side: "right", top: "88%" },
+        { side: "left", top: "93%" },
+        { side: "right", top: "10%" }
+    ];
+
+    for (var i = 0; i < positions.length; i++) {
+
+        var star = document.createElement("span");
+
+        star.className = "sparkle " + (i % 2 === 0 ? "pink" : "white");
+        star.innerHTML = "?";
+
+        star.style.top = positions[i].top;
+
+        if (positions[i].side === "left") {
+            star.style.left = (2 + (i % 3)) + "%";
+        } else {
+            star.style.right = (2 + (i % 3)) + "%";
+        }
+
+        star.style.animationDelay = (i * 0.035) + "s";
+        star.style.fontSize = (22 + (i % 3) * 7) + "px";
+
+        layer.appendChild(star);
+    }
+}
+
+/* MENUTUP POP-UP */
+function closePopup() {
+
+    document.getElementById("popupOverlay").style.display = "none";
+    document.getElementById("popupFrame").src = "";
+    document.getElementById("sparkleLayer").innerHTML = "";
+
+}
+
+/* MENUTUP JIKA KLIK DI LUAR POP-UP */
+function closeOutside(event) {
+
+    if (event.target.id === "popupOverlay") {
+        closePopup();
+    }
+
+}
+
+</script>
+
+</body>
+</html>
